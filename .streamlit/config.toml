@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#087F5B"
+backgroundColor = "#F6FBF8"
+secondaryBackgroundColor = "#E8F4ED"
+textColor = "#14382B"
+borderColor = "#C3DECF"
+dataframeHeaderBackgroundColor = "#DDF0E5"
+chartCategoricalColors = ["#087F5B", "#51978B"]
